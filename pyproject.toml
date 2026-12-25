@@ -9,7 +9,7 @@ description = "Thermal-LIDAR fusion for autonomous search-and-rescue navigation 
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Aiman Hazim", email = "dev@aimanhazim.com" }]
+authors = [{ name = "Aiman Hazim", email = "277709120+a-haz@users.noreply.github.com" }]
 keywords = [
     "robotics",
     "autonomy",
